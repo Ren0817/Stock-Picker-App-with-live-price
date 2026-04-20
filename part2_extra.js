@@ -39,7 +39,7 @@ function getStockPrice(ticker) {
             parsedData["Global Quote"] &&
             parsedData["Global Quote"]["05. price"]
           ) {
-            resolve(parsedData["Global Quote"]["05. price"]);
+            resolve(parseFloat(parsedData["Global Quote"]["05. price"]).toFixed(2));
           } else {
             resolve("Price unavailable");
           }
