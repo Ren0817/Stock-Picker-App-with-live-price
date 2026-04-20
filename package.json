@@ -2,9 +2,9 @@
   "name": "stock-picker-app",
   "version": "1.0.0",
   "description": "maps a company name to a stock ticker symbo and checks the price",
-  "main": "part2.js",
+  "main": "part2_extra.js",
   "scripts": {
-    "start": "node part2.js"
+    "start": "node part2_extra.js"
   },
   "dependencies": {
     "mongodb": "^6.16.0"
