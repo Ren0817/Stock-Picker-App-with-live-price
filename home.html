@@ -1,0 +1,30 @@
+<!--
+Peter Ren
+Assignment 11 - Stock Ticker App
+Part 2 - View 1: Home
+This separate html file handles the page content
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stock Ticker App</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>Stock Ticker App</h1>
+
+    <!-- build the form -->
+    <form method="get" action="/process">
+        Enter a company name or stock ticker:
+        <input type="text" name="searchInput" required>
+        <br><br>
+
+        <input type="radio" name="searchType" value="company" required> Company Name
+        <input type="radio" name="searchType" value="ticker"> Ticker Symbol
+        <br><br>
+
+        <input type="submit" value="Search">
+    </form>
+</body>
+</html>
